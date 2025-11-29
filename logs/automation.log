@@ -1,0 +1,147 @@
+13:05:03.279 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@353efdbf: 1 ms
+13:06:33.963 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\admin\AppData\Local\Temp\testng-eclipse-767430114\testng-customsuite.xml"
+13:06:34.188 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.190 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.193 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.194 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.194 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.202 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+13:06:34.212 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+13:06:34.213 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.213 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.214 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.214 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.215 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.215 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.217 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.217 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.218 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.218 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.220 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.220 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.220 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.220 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.221 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.222 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.223 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.223 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.223 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:06:34.223 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:06:34.231 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\admin\AppData\Local\Temp\testng-eclipse-767430114\testng-customsuite.xml
+
+13:06:34.264 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+13:06:39.741 [main] INFO  testCases.TC001_AccountRegistrationPage - ***** Starting TC001_AccountRegistrationPage *****
+13:06:40.406 [main] INFO  testCases.TC001_AccountRegistrationPage - Clicked on My Account link
+13:06:41.119 [main] INFO  testCases.TC001_AccountRegistrationPage - Clicked on Register link
+13:06:41.123 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details...
+13:06:41.666 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expected message...
+13:06:42.578 [main] INFO  testCases.TC001_AccountRegistrationPage - ***** Finished TC001_AccountRegistrationPage *****
+13:06:43.004 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@29fc1a2b: 88 ms
+13:06:43.007 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6c37bd27: 2 ms
+13:06:43.020 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@58cec85b: 12 ms
+13:06:43.029 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4d23015c: 9 ms
+13:06:43.037 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@773c0293: 7 ms
+13:06:43.038 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@55b8dbda: 0 ms
+13:07:15.553 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\admin\AppData\Local\Temp\testng-eclipse-919283336\testng-customsuite.xml"
+13:07:15.783 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+13:07:15.786 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.787 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.788 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.788 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.789 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.789 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.789 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.797 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+13:07:15.804 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+13:07:15.805 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.806 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.806 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.807 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.807 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.807 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.809 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.809 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.809 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.810 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.812 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.812 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.812 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.813 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.814 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.814 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.815 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.815 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.815 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+13:07:15.815 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+13:07:15.823 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\admin\AppData\Local\Temp\testng-eclipse-919283336\testng-customsuite.xml
+
+13:07:15.850 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+13:07:21.658 [main] INFO  testCases.TC001_AccountRegistrationPage - ***** Starting TC001_AccountRegistrationPage *****
+13:07:21.765 [main] INFO  testCases.TC001_AccountRegistrationPage - Clicked on My Account link
+13:07:22.500 [main] INFO  testCases.TC001_AccountRegistrationPage - Clicked on Register link
+13:07:22.505 [main] INFO  testCases.TC001_AccountRegistrationPage - Providing customer details...
+13:07:23.022 [main] INFO  testCases.TC001_AccountRegistrationPage - Validating expected message...
+13:07:23.776 [main] ERROR testCases.TC001_AccountRegistrationPage - Test Failed...
+13:07:23.777 [main] DEBUG testCases.TC001_AccountRegistrationPage - Debug logs...
+13:07:24.326 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@4cafa9aa: 84 ms
+13:07:24.353 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1ecfcbc9: 27 ms
+13:07:24.365 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@388b401d: 12 ms
+13:07:24.375 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@78faea5f: 9 ms
+13:07:24.386 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6a10b263: 11 ms
+13:07:24.386 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@476ec9d0: 0 ms
+13:06:59.294 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+13:07:04.560 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002_LoginTest *****
+13:07:06.447 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002_LoginTest *****
+18:04:52.744 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+18:05:08.871 [main] INFO  testCases.TC002_LoginTest - ***** Starting TC_002_LoginTest *****
+18:05:12.831 [main] INFO  testCases.TC002_LoginTest - ***** Finished TC_002_LoginTest *****
+10:13:18.572 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+10:13:32.219 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:13:34.341 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:13:34.349 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:13:44.959 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:13:44.965 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:13:46.818 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:13:57.435 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:13:57.445 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:13:59.381 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:20:13.165 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+10:20:20.825 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:20:23.084 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:20:23.089 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:20:33.721 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:20:33.731 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:20:35.787 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:20:46.415 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:20:46.422 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:20:48.165 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:34:23.998 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+10:35:09.340 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Workspace\Automation\OpencartV121\master.xml
+
+10:35:15.719 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:35:20.696 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:35:20.702 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:35:31.966 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:35:36.858 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:35:36.865 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:35:51.095 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:35:51.098 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:35:55.931 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+10:35:55.938 [main] INFO  testCases.TC003_LoginDDT - ***** Starting TC003_LoginDDT *****
+10:36:10.222 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
